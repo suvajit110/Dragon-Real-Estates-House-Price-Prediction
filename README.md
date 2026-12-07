@@ -207,9 +207,4 @@ If using the original Boston Housing dataset, its target values are historical a
 
 **Suvajit De**
 
-- GitHub: [Add your GitHub profile link]
-- LinkedIn: [Add your LinkedIn profile link]
-
----
-
-⭐ If you find this project useful, consider giving the repository a star.
+-
